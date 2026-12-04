@@ -136,3 +136,8 @@ node test/test-client.cjs
 ## License
 
 MIT
+
+## 遇到问题
+
+- 提交 [GitHub Issue](https://github.com/Kun-Fox/dsh-foxy-weibo/issues/new/choose)
+- 或直接联系作者 QQ：**2242711967**
