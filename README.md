@@ -137,6 +137,11 @@ node test/test-client.cjs
 
 MIT
 
+## 使用状态
+
+**只读可用**：浏览时间线、抓取内容不会触发风控。
+**评论、回复、点赞等写操作有账号风控风险**，请自行判断要不要开；只读不回复是安全的。
+
 ## 遇到问题
 
 - 提交 [GitHub Issue](https://github.com/Kun-Fox/dsh-foxy-weibo/issues/new/choose)
