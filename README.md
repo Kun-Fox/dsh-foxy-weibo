@@ -1,5 +1,7 @@
 # dsh-foxy-weibo
 
+> 🖥️ **免 DSH 启动版**：[下载 Foxy 桌面版](https://github.com/Kun-Fox/dsh-foxy/releases/latest)——把 DeepSeek Harness 与全部 6 个 Foxy 插件打成一个独立目录，解压双击 `Foxy.exe` 即用，不必单独安装 DSH；数据存在程序目录 `data\` 下。
+
 Foxy 的微博子插件：按预设关注微博账号、阅读博文、判断是否评论或记录，并通过 `foxyMemory` 写入微博事件。
 
 > 运行于 DSH。它依赖 `dsh-foxy`（人设）和可选的 `dsh-foxy-memory`（记忆）。
